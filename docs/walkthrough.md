@@ -284,6 +284,37 @@ Over three days: stated a question and answered four short prompts; changed one 
 
 ---
 
+## Six months later: when the literature outgrows the index
+
+By summer `_FILED/literature/` holds ninety papers and `INDEX.md` has passed 3 000 words, about a third of its rows being papers on hot electrons. At a sweep the agent says so and proposes `project-revise` — to route, not to prune, because every row's reason to exist is still live. The theorist asks for it:
+
+> Route the hot-electron literature.
+
+Before writing anything, `project-revise` shows the thirty-one rows that will move, exactly as they stand, the sub-index they will move to, the one row that will replace them, and a check:
+
+```
+Moving 31 rows of INDEX.md into _FILED/literature/hot-electron/INDEX.md.
+Each path and condition stands in the sub-index word for word: 31 of 31.
+
+Replacing row:
+| `_FILED/literature/hot-electron/INDEX.md` | When modelling electron
+heating, thermalisation or relaxation in a TCO or a Drude metal: two-
+temperature and nonthermal-electron models, non-parabolic conduction
+bands, Auger-like interband promotion; ITO, AZO, CdO; Z-scan, beam-
+deflection and field-resolved pump-probe data. Warnings inside: the
+erratum to the 2019 effective-mass paper; the 2022 high-fluence data,
+a contrast case outside our fluence range; the 2017 relaxation time,
+superseded by its own authors in 2021. |
+```
+
+The replacing row names what an agent would actually meet while working — materials, models, methods — and every warning beneath it by name, because only `INDEX.md` is read at the start of every session, and a warning moved out of its sight warns nobody. "When consulting the hot-electron papers" would have kept the rows and lost the reminder. The row carries no figure: what a paper found is in the paper, and in `facts.md` once a sweep has accepted it.
+
+A month later a paper on CdO arrives, and the theorist files the inbox. Its row goes into the sub-index and `INDEX.md` is left alone, since the routing row already says "CdO". An erratum would have been different: its row goes into the sub-index too, and the routing row gains it by name in the same operation.
+
+One of the ninety is a 180-page thesis. When it was filed, `project-file` wrote a digest beside it: what each chapter holds, the thesis's notation mapped onto the project's, and the pages worth opening for what. An agent reads the three pages of digest and then opens the thesis at page 112, instead of reading 180. The fact the project took from it names the thesis and page 112 as its provenance, never the digest, which is a route to the source and not a source.
+
+---
+
 ## The same loop for an experimentalist
 
 Swap the roles. The experimentalist's question is "Does the phase shift depend on the film thickness?"; the plan's step 1 is owned by them ("measure 100 nm and 500 nm films at 120 GW/cm²") and the agent prepares a parameter table and a note of what the theory predicts *before* the measurement; step 2 is owned by the agent ("rerun the analysis pipeline on the new raw data; inject a synthetic signal to confirm the pipeline recovers it"); the finding's kind of evidence is `measured`, its provenance names the instrument and the run, and its verification record includes the pipeline rerun and the synthetic-signal test. Nothing else in the system changes.
